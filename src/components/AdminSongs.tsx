@@ -47,7 +47,7 @@ const AdminSongs: React.FC = () => {
       artist: artist.trim(), 
       album: album.trim() || 'Single', 
       duration: durationNum, 
-      coverUrl: '/assets/covers/aurora.svg',
+      coverUrl: `${import.meta.env.BASE_URL}assets/covers/aurora.svg`,
       isLiked: false
     }
     addSong(newSong)

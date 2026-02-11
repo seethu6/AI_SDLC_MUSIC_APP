@@ -79,7 +79,7 @@ const HomeBrowse: React.FC = () => {
         <main role="main">
         <section className="hero-section" aria-labelledby="hero-title">
           <div className="hero-banner">
-            <div className="banner-image"><img src={list[0]?.coverUrl ?? '/assets/covers/aurora.svg'} alt="banner" /></div>
+            <div className="banner-image"><img src={list[0]?.coverUrl ?? `${import.meta.env.BASE_URL}assets/covers/aurora.svg`} alt="banner" /></div>
             <div className="hero-content">
               <h1 id="hero-title">Your Soundtrack,<br/>Limitless.</h1>
               <p>Dive into SonicStream, your personalized gateway to millions of songs.</p>
