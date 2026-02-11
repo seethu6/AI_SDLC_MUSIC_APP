@@ -1,31 +1,18 @@
 import type { Song, Playlist, Artist } from '../types'
 
-// Import cover images
-import auroraCover from '../assets/covers/aurora.svg'
-import midnightCover from '../assets/covers/midnight.svg'
-import shorelineCover from '../assets/covers/shoreline.svg'
-import elevationCover from '../assets/covers/elevation.svg'
-import breezeCover from '../assets/covers/breeze.svg'
-import neonCover from '../assets/covers/neon.svg'
-
-// Import artist images
-import novaImage from '../assets/artists/nova.svg'
-import solaceImage from '../assets/artists/solace.svg'
-import tideImage from '../assets/artists/tide.svg'
-
 export const songs: Song[] = [
-  { id: 's1', title: 'Aurora', artist: 'Nova', album: 'Dawn', duration: 198, coverUrl: auroraCover, isLiked: false },
-  { id: 's2', title: 'Midnight', artist: 'Solace', album: 'Nightfall', duration: 245, coverUrl: midnightCover, isLiked: true },
-  { id: 's3', title: 'Shoreline', artist: 'Tide', album: 'Seaside', duration: 203, coverUrl: shorelineCover, isLiked: false },
-  { id: 's4', title: 'Elevation', artist: 'Peak', album: 'Highways', duration: 180, coverUrl: elevationCover, isLiked: false },
-  { id: 's5', title: 'Breeze', artist: 'Aeris', album: 'Winds', duration: 220, coverUrl: breezeCover, isLiked: false },
-  { id: 's6', title: 'Neon Roads', artist: 'Citylight', album: 'Afterglow', duration: 256, coverUrl: neonCover, isLiked: true }
+  { id: 's1', title: 'Aurora', artist: 'Nova', album: 'Dawn', duration: 198, coverUrl: './assets/covers/aurora.svg', isLiked: false },
+  { id: 's2', title: 'Midnight', artist: 'Solace', album: 'Nightfall', duration: 245, coverUrl: './assets/covers/midnight.svg', isLiked: true },
+  { id: 's3', title: 'Shoreline', artist: 'Tide', album: 'Seaside', duration: 203, coverUrl: './assets/covers/shoreline.svg', isLiked: false },
+  { id: 's4', title: 'Elevation', artist: 'Peak', album: 'Highways', duration: 180, coverUrl: './assets/covers/elevation.svg', isLiked: false },
+  { id: 's5', title: 'Breeze', artist: 'Aeris', album: 'Winds', duration: 220, coverUrl: './assets/covers/breeze.svg', isLiked: false },
+  { id: 's6', title: 'Neon Roads', artist: 'Citylight', album: 'Afterglow', duration: 256, coverUrl: './assets/covers/neon.svg', isLiked: true }
 ]
 
 export const artists: Artist[] = [
-  { id: 'a1', name: 'Nova', image: novaImage },
-  { id: 'a2', name: 'Solace', image: solaceImage },
-  { id: 'a3', name: 'Tide', image: tideImage }
+  { id: 'a1', name: 'Nova', image: './assets/artists/nova.svg' },
+  { id: 'a2', name: 'Solace', image: './assets/artists/solace.svg' },
+  { id: 'a3', name: 'Tide', image: './assets/artists/tide.svg' }
 ]
 
 export const playlists: Playlist[] = [

@@ -6,7 +6,6 @@ import '../sec/admin.css'
 import '../sec/home.css'
 import ConfirmModal from './ConfirmModal'
 import EditSongModal from './EditSongModal'
-import auroraCover from '../assets/covers/aurora.svg'
 
 const AdminSongs: React.FC = () => {
   const { songs, deleteSong, addSong, updateSong, user, logout } = useApp()
@@ -48,7 +47,7 @@ const AdminSongs: React.FC = () => {
       artist: artist.trim(), 
       album: album.trim() || 'Single', 
       duration: durationNum, 
-      coverUrl: auroraCover,
+      coverUrl: './assets/covers/aurora.svg',
       isLiked: false
     }
     addSong(newSong)
