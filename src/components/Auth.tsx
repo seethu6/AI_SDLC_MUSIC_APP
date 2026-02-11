@@ -13,7 +13,7 @@ const Auth: React.FC = () => {
   const [error, setError] = useState('')
 
   // Redirect if already logged in
-  React.useEffect(() => {
+  React.useEffect(() => { 
     if (isLoggedIn) navigate('/')
   }, [isLoggedIn, navigate])
 
