@@ -32,9 +32,13 @@ const AppContent = () => {
 }
 
 function App() {
+  const basename = import.meta.env.BASE_URL.endsWith('/') 
+    ? import.meta.env.BASE_URL.slice(0, -1) 
+    : import.meta.env.BASE_URL
+    
   return (
     <AppProvider>
-      <BrowserRouter basename="/AI_SDLC_MUSIC_APP">
+      <BrowserRouter basename={basename}>
         <AppContent />
       </BrowserRouter>
     </AppProvider>
