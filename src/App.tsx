@@ -34,7 +34,7 @@ const AppContent = () => {
 function App() {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/AI_SDLC_MUSIC_APP">
         <AppContent />
       </BrowserRouter>
     </AppProvider>
