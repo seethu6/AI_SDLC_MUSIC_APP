@@ -1,0 +1,187 @@
+1. Header / Navigation Bar
+
+Background: White
+
+Components:
+
+Logo + App name SonicStream (purple color #8a2be2 or similar)
+
+Navigation links: Browse, Now Playing, Playlists (black/dark text)
+
+Search bar (right-aligned)
+
+User profile image/avatar (right-aligned, circular)
+
+Tasks:
+
+Create a header component
+
+Add logo + brand text with styling
+
+Implement nav links (hover effect)
+
+Add search input
+
+Add avatar image
+
+Make header responsive
+
+2. Main Player Section (Left Panel)
+
+Background: White card with rounded corners (border-radius ~12px), subtle shadow
+
+Components:
+
+Album Cover Image
+
+Square with rounded corners
+
+Image placeholder
+
+Track Details
+
+Track title (Starlight Odyssey) — bold, large font
+
+Artist + Album info (Cosmic Voyager • Galactic Grooves) — smaller font, grey text
+
+Bitrate (320 kbps) with signal icon
+
+Progress Slider
+
+Current time (1:30) and total time (4:00) displayed on ends
+
+Purple slider for track progress
+
+Playback Controls
+
+Shuffle
+
+Previous
+
+Play/Pause (highlighted with circle background)
+
+Next
+
+Repeat
+
+Volume Control
+
+Small slider
+
+Speaker icon
+
+Microphone icon
+
+Tasks:
+
+Create a PlayerCard component
+
+Add album cover image placeholder
+
+Display track title, artist info, bitrate
+
+Implement progress slider with time labels
+
+Add playback buttons (with icons)
+
+Add volume slider and mic button
+
+Add hover/active state for buttons
+
+Ensure responsive layout
+
+3. Playlist / Queue Section (Right Panel)
+
+Background: White card with rounded corners
+
+Components:
+
+Now Playing header with + New Playlist link
+
+Toggle between Playlist and Queue buttons
+
+Playlist Items
+
+Each item: small music icon, song title, artist name, duration
+
+Currently playing song highlighted (light purple background)
+
+Edit and Delete buttons for the playlist
+
+Tasks:
+
+Create a PlaylistPanel component
+
+Add header with "Now Playing" and "New Playlist"
+
+Toggle buttons for Playlist / Queue
+
+Render list of songs dynamically
+
+Highlight currently playing song
+
+Add edit and delete buttons with proper styling
+
+Scrollable if song list is long
+
+4. Footer Section
+
+Background: White
+
+Components:
+
+App logo + short description
+
+Social media icons (GitHub, Twitter, LinkedIn, Instagram, Facebook)
+
+Company links: About Us, Careers, Contact
+
+Support links: FAQ, Help Center
+
+Legal links: Privacy Policy, Terms of Service
+
+Copyright text
+
+Tasks:
+
+Create a Footer component
+
+Display logo and description
+
+Add social media icons
+
+Create sections: Company / Support / Legal
+
+Ensure responsive layout for mobile
+
+5. Colors & Styling
+
+Primary color: Purple for logo, sliders, highlight (#8a2be2)
+
+Text color: Black / dark gray
+
+Backgrounds: White for cards, subtle gray for highlighted playlist item
+
+Rounded corners: 12px cards, buttons
+
+Shadows: subtle for main player and playlist panels
+
+6. Misc / Functional Tasks
+
+Implement lazy loading for images
+
+Responsive design for header, player, playlist, footer
+
+Hover and active states for buttons
+
+Dynamic playlist rendering
+
+Highlight currently playing song
+
+Progress bar updates with audio
+
+Volume control functional
+
+Search functionality in header
+
+Ability to toggle playlist/queue

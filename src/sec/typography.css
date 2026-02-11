@@ -1,0 +1,10 @@
+/* Typography scale and utilities */
+h1 { font-size: 1.75rem; line-height: 1.1; margin: 0 0 0.5rem; }
+h2 { font-size: 1.25rem; margin: 0 0 0.5rem; }
+h3 { font-size: 1rem; margin: 0 0 0.5rem; }
+
+.lead { color: #333333; font-size: 0.95rem; }
+.muted { color: #666666; }
+
+/* Utility */
+.text-capitalize { text-transform: capitalize; }

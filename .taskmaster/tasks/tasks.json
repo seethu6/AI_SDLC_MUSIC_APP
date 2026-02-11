@@ -1,0 +1,689 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Set up React TypeScript project with routing and UI framework",
+        "description": "Initialize a new React project with TypeScript support, configure React Router for navigation, and integrate the chosen UI library (Material-UI, Tailwind CSS, or Bootstrap)",
+        "details": "1. Create React app with TypeScript template: npx create-react-app music-app --template typescript\n2. Install React Router: npm install react-router-dom @types/react-router-dom\n3. Install UI framework (e.g., Material-UI): npm install @mui/material @emotion/react @emotion/styled\n4. Set up basic folder structure:\n   - src/components/\n   - src/pages/\n   - src/data/\n   - src/types/\n5. Configure routing in App.tsx with routes for Home, Search, Playlist, and Now Playing\n6. Create base layout component with navigation",
+        "testStrategy": "Verify project builds without errors, routing works between pages, UI framework components render correctly, TypeScript compilation succeeds",
+        "priority": "high",
+        "dependencies": [],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Initialize React TypeScript project and install core dependencies",
+            "description": "Create a new React application with TypeScript template and install essential dependencies including React Router and chosen UI framework",
+            "dependencies": [],
+            "details": "Execute npx create-react-app music-app --template typescript to initialize the project. Then install React Router DOM with npm install react-router-dom @types/react-router-dom. Finally, install Material-UI as the UI framework using npm install @mui/material @emotion/react @emotion/styled. Verify all installations complete successfully and the project runs without errors.",
+            "status": "pending",
+            "testStrategy": "Run npm start to ensure the development server starts without errors. Check package.json to verify all dependencies are listed. Run npm run build to ensure TypeScript compilation succeeds."
+          },
+          {
+            "id": 2,
+            "title": "Create project folder structure and organize directories",
+            "description": "Set up the recommended folder structure within the src directory to organize components, pages, data, and type definitions",
+            "dependencies": [
+              1
+            ],
+            "details": "Create the following directories inside src folder: components/ for reusable UI components, pages/ for route-specific page components, data/ for dummy data and data management, and types/ for TypeScript interface definitions. Also create subdirectories like components/common/, components/layout/, and pages/Home/, pages/Search/, pages/Playlist/, pages/NowPlaying/ for better organization.",
+            "status": "pending",
+            "testStrategy": "Verify all directories are created correctly by checking the file explorer. Create index.ts files in each directory to ensure imports work properly."
+          },
+          {
+            "id": 3,
+            "title": "Configure React Router and define application routes",
+            "description": "Set up React Router in App.tsx with routes for all main pages including Home, Search, Playlist, and Now Playing screens",
+            "dependencies": [
+              2
+            ],
+            "details": "Import BrowserRouter, Routes, and Route from react-router-dom in App.tsx. Define routes for / (Home), /search (Search), /playlist/:id (Playlist details), and /now-playing (Now Playing). Create placeholder components for each route in their respective page directories. Wrap the entire app with BrowserRouter and ensure navigation between routes works correctly.",
+            "status": "pending",
+            "testStrategy": "Navigate to each route manually in the browser to verify they load correctly. Test dynamic playlist routes with different IDs. Ensure browser back/forward buttons work as expected."
+          },
+          {
+            "id": 4,
+            "title": "Create base layout component with navigation",
+            "description": "Build a reusable layout component that includes navigation menu, header, and content area that wraps around all pages",
+            "dependencies": [
+              3
+            ],
+            "details": "Create a Layout component in components/layout/Layout.tsx that includes a navigation bar with links to Home, Search, and Playlists using React Router's Link or NavLink components. Style the navigation using Material-UI components like AppBar, Toolbar, and Button. Implement active link highlighting. The layout should accept children props to render page content. Update App.tsx to wrap all routes with this Layout component.",
+            "status": "pending",
+            "testStrategy": "Verify navigation links work correctly and highlight the active page. Test that the layout persists when navigating between pages. Ensure responsive behavior on different screen sizes."
+          },
+          {
+            "id": 5,
+            "title": "Configure Material-UI theme and global styles",
+            "description": "Set up Material-UI theme provider with custom theme configuration and establish consistent styling across the application",
+            "dependencies": [
+              4
+            ],
+            "details": "Create a theme configuration file in src/theme/theme.ts defining primary and secondary colors, typography, and spacing. Wrap the app with ThemeProvider from Material-UI in App.tsx. Set up global CSS reset and base styles in index.css. Configure Material-UI components to use the custom theme. Add responsive breakpoints and ensure consistent styling patterns throughout the application.",
+            "status": "pending",
+            "testStrategy": "Verify theme colors are applied correctly to Material-UI components. Test responsive breakpoints by resizing the browser. Ensure typography and spacing are consistent across all pages."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Create dummy data structure and TypeScript interfaces",
+        "description": "Define TypeScript interfaces for Song, Playlist, and Artist entities, and create comprehensive dummy data in JSON format to simulate a real music library",
+        "details": "1. Create TypeScript interfaces in src/types/index.ts:\n```typescript\ninterface Song {\n  id: string;\n  title: string;\n  artist: string;\n  album: string;\n  duration: number;\n  coverUrl: string;\n  isLiked: boolean;\n}\n\ninterface Playlist {\n  id: string;\n  name: string;\n  songs: Song[];\n  createdAt: Date;\n}\n\ninterface Artist {\n  id: string;\n  name: string;\n  image: string;\n}\n```\n2. Create dummy data in src/data/dummyData.ts with at least 100 songs, 10 playlists, and 20 artists\n3. Include variety in genres, durations, and album art URLs (use placeholder images)\n4. Export data as typed constants",
+        "testStrategy": "Validate TypeScript interfaces compile without errors, ensure dummy data conforms to interfaces, verify data can be imported and accessed in components",
+        "priority": "high",
+        "dependencies": [
+          1
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create TypeScript interfaces for music entities",
+            "description": "Define TypeScript interfaces for Song, Playlist, and Artist entities in src/types/index.ts",
+            "dependencies": [],
+            "details": "Create a new file src/types/index.ts and define three interfaces: Song (with id, title, artist, album, duration, coverUrl, isLiked), Playlist (with id, name, songs array, createdAt), and Artist (with id, name, image). Export all interfaces for use throughout the application.",
+            "status": "pending",
+            "testStrategy": "Verify TypeScript compilation succeeds without errors, ensure all interfaces are properly exported and can be imported in other files"
+          },
+          {
+            "id": 2,
+            "title": "Generate diverse dummy song data",
+            "description": "Create at least 100 songs with varied genres, durations, and placeholder album art URLs",
+            "dependencies": [
+              1
+            ],
+            "details": "In src/data/dummyData.ts, create an array of 100+ Song objects with realistic data including varied song titles, artist names, album names, durations (120-300 seconds), and placeholder image URLs from services like picsum.photos or placeholder.com. Ensure variety in genres and artists.",
+            "status": "pending",
+            "testStrategy": "Validate all songs conform to the Song interface, check for data variety and uniqueness, ensure no duplicate IDs exist"
+          },
+          {
+            "id": 3,
+            "title": "Create dummy artist data with images",
+            "description": "Generate at least 20 artist objects with names and placeholder profile images",
+            "dependencies": [
+              1
+            ],
+            "details": "In the same dummyData.ts file, create an array of 20+ Artist objects with unique IDs, diverse artist names (matching those used in songs), and placeholder profile image URLs. Include various music genres representation like pop, rock, jazz, classical, and electronic artists.",
+            "status": "pending",
+            "testStrategy": "Verify all artists match the Artist interface, ensure artist names correspond to those used in song data, validate image URLs are properly formatted"
+          },
+          {
+            "id": 4,
+            "title": "Build playlist dummy data with song references",
+            "description": "Create 10 playlists with different themes, each containing references to existing songs",
+            "dependencies": [
+              1,
+              2
+            ],
+            "details": "Create 10 Playlist objects with themed names like 'Summer Hits', 'Workout Mix', 'Chill Vibes', etc. Each playlist should contain 10-20 songs from the dummy song data, with proper Date objects for createdAt. Ensure some songs appear in multiple playlists to simulate realistic usage.",
+            "status": "pending",
+            "testStrategy": "Validate playlists conform to interface, verify all song references exist in song data, check date formatting and playlist name uniqueness"
+          },
+          {
+            "id": 5,
+            "title": "Export typed constants and add data utilities",
+            "description": "Export all dummy data as typed constants and create utility functions for data access",
+            "dependencies": [
+              2,
+              3,
+              4
+            ],
+            "details": "At the end of dummyData.ts, export all data as typed constants (export const dummySongs: Song[], dummyPlaylists: Playlist[], dummyArtists: Artist[]). Additionally, create utility functions like getSongById, getArtistSongs, and getPlaylistDuration to facilitate data access throughout the application.",
+            "status": "pending",
+            "testStrategy": "Test all exports are accessible from other files, verify utility functions return correct data, ensure TypeScript types are properly inferred"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Implement SongCard component with interactive features",
+        "description": "Create a reusable SongCard component that displays song information, handles click events, and includes like button functionality with local state management",
+        "details": "1. Create SongCard.tsx component:\n```typescript\ninterface SongCardProps {\n  song: Song;\n  onPlay: (song: Song) => void;\n  onLike: (songId: string) => void;\n  onAddToPlaylist: (songId: string) => void;\n}\n```\n2. Implement card layout with:\n   - Album cover image\n   - Song title and artist\n   - Duration display\n   - Like button (heart icon)\n   - Add to playlist button\n   - Play button on hover\n3. Add hover effects and transitions\n4. Handle click events for play, like, and add to playlist\n5. Use UI framework components for consistent styling",
+        "testStrategy": "Test all interactive elements work correctly, verify like state toggles visually, ensure proper event propagation, test responsive design on different screen sizes",
+        "priority": "high",
+        "dependencies": [
+          2
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create SongCard component structure and interface",
+            "description": "Set up the basic SongCard.tsx component file with TypeScript interface and props structure",
+            "dependencies": [],
+            "details": "Create SongCard.tsx file in components directory. Define the SongCardProps interface with song, onPlay, onLike, and onAddToPlaylist props. Set up the basic functional component structure with proper TypeScript typing and export statement.",
+            "status": "pending",
+            "testStrategy": "Verify component renders without errors, check TypeScript compilation passes, ensure all props are properly typed"
+          },
+          {
+            "id": 2,
+            "title": "Implement card layout with visual elements",
+            "description": "Build the visual layout of the SongCard including album cover, song info, and button placement",
+            "dependencies": [
+              1
+            ],
+            "details": "Create the card layout using UI framework components. Add album cover image with fallback placeholder, display song title and artist name with proper typography, show duration in MM:SS format, position like button with heart icon, add playlist button, and implement play button that appears on hover. Use flexbox or grid for responsive layout.",
+            "status": "pending",
+            "testStrategy": "Visual regression testing to ensure layout matches design, verify all elements display correctly with different song data lengths, test responsive behavior on mobile/tablet/desktop"
+          },
+          {
+            "id": 3,
+            "title": "Add interactive hover effects and CSS transitions",
+            "description": "Implement smooth hover states, transitions, and visual feedback for user interactions",
+            "dependencies": [
+              2
+            ],
+            "details": "Add CSS transitions for smooth hover effects on the card (scale, shadow). Implement play button fade-in on card hover using opacity transition. Add hover states for all buttons with color/scale changes. Create active/pressed states for better user feedback. Ensure transitions are performant using transform and opacity properties.",
+            "status": "pending",
+            "testStrategy": "Test hover effects work smoothly without lag, verify transitions complete within 200-300ms, ensure no layout shift occurs during hover, test on touch devices for proper behavior"
+          },
+          {
+            "id": 4,
+            "title": "Implement click handlers and event management",
+            "description": "Add click event handlers for play, like, and add to playlist actions with proper event handling",
+            "dependencies": [
+              3
+            ],
+            "details": "Implement onClick handlers for play button that calls onPlay prop with song data. Add like button handler that toggles visual state and calls onLike with songId. Create add to playlist handler with proper event propagation. Prevent event bubbling when clicking buttons to avoid triggering card click. Add proper error handling for failed actions.",
+            "status": "pending",
+            "testStrategy": "Unit test each click handler fires correct callback, verify event propagation works correctly, test error scenarios, ensure no memory leaks from event listeners"
+          },
+          {
+            "id": 5,
+            "title": "Add local state management for like button",
+            "description": "Implement local state to manage the like button's visual state and provide immediate user feedback",
+            "dependencies": [
+              4
+            ],
+            "details": "Add useState hook to track local liked state for immediate UI feedback. Implement optimistic updates - change heart icon immediately on click before API call. Sync local state with props if liked status changes externally. Add loading state for like button during async operations. Handle error cases by reverting optimistic updates if API call fails.",
+            "status": "pending",
+            "testStrategy": "Test like state toggles immediately on click, verify state syncs with props correctly, test error handling reverts optimistic updates, ensure no race conditions with rapid clicks"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Build Home Screen with song list and featured playlists",
+        "description": "Implement the Home Screen component that displays a grid of song cards and featured playlists section using dummy data",
+        "details": "1. Create HomePage.tsx component\n2. Implement layout with sections:\n   - Featured playlists carousel/grid\n   - Recently played songs\n   - Popular songs grid\n3. Use CSS Grid or Flexbox for responsive layout\n4. Implement state management for liked songs using React Context or local state\n5. Add loading skeleton components for better UX\n6. Paginate song list if > 20 items\n```typescript\nconst HomePage = () => {\n  const [songs, setSongs] = useState<Song[]>(dummySongs);\n  const [likedSongs, setLikedSongs] = useState<Set<string>>(new Set());\n  \n  const handleLike = (songId: string) => {\n    setLikedSongs(prev => {\n      const newSet = new Set(prev);\n      if (newSet.has(songId)) {\n        newSet.delete(songId);\n      } else {\n        newSet.add(songId);\n      }\n      return newSet;\n    });\n  };\n}\n```",
+        "testStrategy": "Verify all sections render with dummy data, test like functionality persists during session, ensure responsive grid layout works, validate performance with 100+ song cards",
+        "priority": "high",
+        "dependencies": [
+          3
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create HomePage component structure and layout",
+            "description": "Set up the HomePage.tsx component with basic structure and responsive layout using CSS Grid/Flexbox",
+            "dependencies": [],
+            "details": "Create HomePage.tsx in src/pages/ with the basic component structure. Implement a responsive layout using CSS Grid for the main sections: featured playlists at the top, recently played songs in the middle, and popular songs grid at the bottom. Set up proper spacing and breakpoints for mobile, tablet, and desktop views.",
+            "status": "pending",
+            "testStrategy": "Verify component renders without errors, test responsive layout on different screen sizes (320px, 768px, 1024px+), ensure grid adjusts columns appropriately"
+          },
+          {
+            "id": 2,
+            "title": "Implement featured playlists carousel section",
+            "description": "Build the featured playlists carousel/grid component with horizontal scrolling and playlist cards",
+            "dependencies": [
+              1
+            ],
+            "details": "Create a FeaturedPlaylists component that displays playlist cards in a horizontal scrollable container. Each playlist card should show playlist cover image (collage of 4 song covers), playlist name, and song count. Implement smooth horizontal scrolling with navigation arrows. Use dummy playlist data from the data layer.",
+            "status": "pending",
+            "testStrategy": "Test horizontal scrolling functionality, verify playlist cards display correct information, ensure navigation arrows work properly, test touch/swipe gestures on mobile"
+          },
+          {
+            "id": 3,
+            "title": "Build song grid sections with SongCard integration",
+            "description": "Implement Recently Played and Popular Songs sections using the existing SongCard component",
+            "dependencies": [
+              1
+            ],
+            "details": "Create RecentlyPlayed and PopularSongs components that render grids of SongCard components. Import and use the SongCard component from Task 3, passing appropriate props. Implement responsive grid layouts that adjust columns based on screen size (1 column mobile, 2-3 tablet, 4-6 desktop). Use dummy song data and limit initial display to 8-12 songs per section.",
+            "status": "pending",
+            "testStrategy": "Verify SongCard components render correctly in grid layout, test responsive column adjustments, ensure all SongCard interactions work within the HomePage context"
+          },
+          {
+            "id": 4,
+            "title": "Add state management for liked songs and pagination",
+            "description": "Implement local state management for tracking liked songs and add pagination for song lists exceeding 20 items",
+            "dependencies": [
+              3
+            ],
+            "details": "Implement the state management logic as shown in the code snippet with useState for songs and likedSongs Set. Create handleLike function to toggle liked status. Add pagination logic to show 20 songs per page with 'Load More' button or infinite scroll. Ensure liked state persists during the session and updates UI immediately when toggled.",
+            "status": "pending",
+            "testStrategy": "Test like/unlike functionality updates UI immediately, verify pagination loads correct number of items, ensure liked state persists while navigating within HomePage, test performance with 100+ songs"
+          },
+          {
+            "id": 5,
+            "title": "Create loading skeletons and integrate all sections",
+            "description": "Implement loading skeleton components and integrate all sections into the complete HomePage",
+            "dependencies": [
+              2,
+              3,
+              4
+            ],
+            "details": "Create LoadingSkeleton components for playlist cards and song cards using CSS animations or a skeleton library. Implement loading states that show skeletons while data is being fetched/processed. Integrate all sections (featured playlists, recently played, popular songs) into the HomePage with proper error handling. Add smooth transitions between loading and loaded states.",
+            "status": "pending",
+            "testStrategy": "Verify skeleton components display during loading states, test smooth transitions from loading to loaded state, ensure error states are handled gracefully, validate overall HomePage integration works seamlessly"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Implement SearchBar and Search Screen with filtering",
+        "description": "Create a SearchBar component with real-time local filtering and a dedicated Search Screen that filters songs by title, artist, and album",
+        "details": "1. Create SearchBar.tsx component:\n```typescript\nconst SearchBar = ({ onSearch }: { onSearch: (query: string) => void }) => {\n  const [searchTerm, setSearchTerm] = useState('');\n  \n  useEffect(() => {\n    const debounced = setTimeout(() => {\n      onSearch(searchTerm);\n    }, 300);\n    return () => clearTimeout(debounced);\n  }, [searchTerm]);\n}\n```\n2. Implement Search Screen with:\n   - Search input with debouncing\n   - Filter logic for songs array\n   - Display filtered results\n   - Show 'No results' message when empty\n3. Add search filters (by artist, album, genre)\n4. Implement search history in local storage\n5. Add clear search functionality",
+        "testStrategy": "Test search filters songs correctly by all fields, verify debouncing works (300ms delay), ensure 'No results' UI appears when appropriate, test search persistence",
+        "priority": "medium",
+        "dependencies": [
+          3
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create SearchBar component with debounced input",
+            "description": "Build the SearchBar.tsx component with controlled input and debouncing logic for optimized search performance",
+            "dependencies": [],
+            "details": "Create SearchBar.tsx component that accepts an onSearch callback prop. Implement controlled input with useState for searchTerm. Add useEffect hook with 300ms debounce timeout to prevent excessive search calls. Include clear button to reset search input. Style with appropriate padding, border radius, and focus states.",
+            "status": "pending",
+            "testStrategy": "Test that onSearch is called after 300ms delay, verify rapid typing only triggers one search call, ensure clear button resets input and triggers empty search"
+          },
+          {
+            "id": 2,
+            "title": "Implement Search Screen UI layout and navigation",
+            "description": "Create the Search Screen component with proper layout structure and navigation integration",
+            "dependencies": [
+              1
+            ],
+            "details": "Create SearchScreen.tsx component with SearchBar at the top. Add navigation route configuration to access search screen. Implement responsive layout with proper spacing and sections for search results. Add loading state UI and empty state placeholder. Include back navigation button if accessed from other screens.",
+            "status": "pending",
+            "testStrategy": "Verify search screen renders correctly, test navigation to/from search screen works, ensure responsive layout adapts to different screen sizes"
+          },
+          {
+            "id": 3,
+            "title": "Build multi-field filtering logic for songs",
+            "description": "Implement comprehensive filtering functionality that searches across song title, artist name, and album fields",
+            "dependencies": [
+              2
+            ],
+            "details": "Create filterSongs utility function that accepts search query and songs array. Implement case-insensitive search across title, artist, and album fields. Add support for partial matches and handle special characters. Optimize filtering algorithm for performance with large datasets. Return filtered results sorted by relevance.",
+            "status": "pending",
+            "testStrategy": "Test filtering works for all fields (title, artist, album), verify case-insensitive matching, ensure partial matches return correct results, validate performance with 1000+ songs"
+          },
+          {
+            "id": 4,
+            "title": "Add search history with localStorage persistence",
+            "description": "Implement search history feature that saves recent searches and persists them in localStorage",
+            "dependencies": [
+              3
+            ],
+            "details": "Create useSearchHistory custom hook to manage search history state. Implement localStorage integration to persist last 10 searches. Add functionality to display recent searches when search input is focused. Include option to clear individual history items or all history. Handle edge cases like duplicate searches and storage quota limits.",
+            "status": "pending",
+            "testStrategy": "Verify search history persists after page reload, test maximum history limit of 10 items, ensure duplicates are handled correctly, validate localStorage error handling"
+          },
+          {
+            "id": 5,
+            "title": "Implement advanced search filters UI and functionality",
+            "description": "Add filter options for genre, artist, and album with toggle controls and visual feedback",
+            "dependencies": [
+              4
+            ],
+            "details": "Create SearchFilters component with checkboxes or chips for filter categories. Implement filter state management to combine with text search. Add visual indicators for active filters with count badges. Include 'Clear all filters' functionality. Ensure filters work in combination with search query. Add smooth animations for filter transitions.",
+            "status": "pending",
+            "testStrategy": "Test individual and combined filter functionality, verify filter counts update correctly, ensure clear filters resets all selections, validate filter persistence during search"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Create Playlist management screens and components",
+        "description": "Build playlist creation form, playlist view screen, and PlaylistCard component with ability to add/remove songs using dummy data",
+        "details": "1. Create PlaylistCard.tsx component for displaying playlists\n2. Implement CreatePlaylistModal.tsx:\n```typescript\nconst CreatePlaylistModal = ({ onSave }: { onSave: (playlist: Playlist) => void }) => {\n  const [playlistName, setPlaylistName] = useState('');\n  const [selectedSongs, setSelectedSongs] = useState<Song[]>([]);\n  \n  const handleSave = () => {\n    if (!playlistName.trim()) {\n      // Show error\n      return;\n    }\n    onSave({\n      id: Date.now().toString(),\n      name: playlistName,\n      songs: selectedSongs,\n      createdAt: new Date()\n    });\n  };\n}\n```\n3. Create PlaylistView.tsx for viewing/editing playlists\n4. Implement drag-and-drop to reorder songs\n5. Add delete playlist functionality\n6. Store playlists in React Context or local state",
+        "testStrategy": "Verify playlist creation with validation, test adding/removing songs, ensure playlist persists during session, validate empty playlist shows appropriate message",
+        "priority": "medium",
+        "dependencies": [
+          3
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create PlaylistCard component for displaying playlist information",
+            "description": "Build a reusable PlaylistCard component that displays playlist name, song count, and thumbnail",
+            "dependencies": [],
+            "details": "Create PlaylistCard.tsx in src/components with props for playlist data. Display playlist name, number of songs, creation date, and a grid of 4 song covers as thumbnail. Include hover effects and click handler to navigate to playlist view.",
+            "status": "pending",
+            "testStrategy": "Test component renders with different playlist sizes, verify click navigation works, ensure responsive design on various screen sizes"
+          },
+          {
+            "id": 2,
+            "title": "Implement CreatePlaylistModal with form validation and song selection",
+            "description": "Build the modal component for creating new playlists with name input and song selection interface",
+            "dependencies": [],
+            "details": "Complete CreatePlaylistModal.tsx implementation with playlist name validation, song selection UI with checkboxes, search functionality within modal to find songs, and error handling for empty playlist names. Style with consistent UI framework components.",
+            "status": "pending",
+            "testStrategy": "Verify form validation prevents empty names, test song selection/deselection, ensure modal closes after successful creation, validate search within modal filters songs correctly"
+          },
+          {
+            "id": 3,
+            "title": "Create PlaylistView screen for viewing and editing playlists",
+            "description": "Implement the main playlist viewing screen with song list, add/remove functionality, and playlist metadata",
+            "dependencies": [
+              1,
+              2
+            ],
+            "details": "Build PlaylistView.tsx component that displays playlist details, shows all songs with SongCard components, implements remove song functionality with confirmation, adds 'Add Songs' button to open song selection modal, and displays playlist statistics (total duration, song count).",
+            "status": "pending",
+            "testStrategy": "Test adding/removing songs updates the view, verify playlist statistics calculate correctly, ensure navigation from PlaylistCard works, validate empty playlist state"
+          },
+          {
+            "id": 4,
+            "title": "Implement drag-and-drop functionality for reordering songs",
+            "description": "Add drag-and-drop capability to reorder songs within a playlist using a library like react-beautiful-dnd",
+            "dependencies": [
+              3
+            ],
+            "details": "Install and configure react-beautiful-dnd or similar library. Implement draggable song items in PlaylistView, add visual feedback during drag operations, update playlist song order in state after drop, and ensure mobile-friendly alternative (up/down buttons) for reordering.",
+            "status": "pending",
+            "testStrategy": "Test drag and drop reorders songs correctly, verify state updates persist, ensure keyboard accessibility, validate mobile fallback buttons work"
+          },
+          {
+            "id": 5,
+            "title": "Add playlist management context and delete functionality",
+            "description": "Create React Context for playlist state management and implement delete playlist feature with confirmation",
+            "dependencies": [
+              3,
+              4
+            ],
+            "details": "Create PlaylistContext.tsx with useReducer for playlist CRUD operations. Implement delete confirmation modal, add delete button to PlaylistView and PlaylistCard, update all components to use context instead of local state, and persist playlists to localStorage for session persistence.",
+            "status": "pending",
+            "testStrategy": "Verify context provides playlist data to all components, test delete removes playlist from all views, ensure localStorage persistence works across page refreshes"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Develop Now Playing component with playback controls",
+        "description": "Create a persistent Now Playing bar that displays current song information and simulates playback controls without actual audio",
+        "details": "1. Create NowPlayingBar.tsx as a fixed bottom component:\n```typescript\nconst NowPlayingBar = () => {\n  const [currentSong, setCurrentSong] = useState<Song | null>(null);\n  const [isPlaying, setIsPlaying] = useState(false);\n  const [progress, setProgress] = useState(0);\n  \n  useEffect(() => {\n    if (isPlaying && currentSong) {\n      const interval = setInterval(() => {\n        setProgress(prev => {\n          if (prev >= 100) {\n            setIsPlaying(false);\n            return 0;\n          }\n          return prev + (100 / currentSong.duration);\n        });\n      }, 1000);\n      return () => clearInterval(interval);\n    }\n  }, [isPlaying, currentSong]);\n}\n```\n2. Include controls: play/pause, next, previous, volume slider\n3. Display song info: title, artist, album art\n4. Add progress bar with time display\n5. Implement shuffle and repeat buttons\n6. Use React Context to share current song state",
+        "testStrategy": "Test play/pause toggles correctly, verify progress bar simulates playback, ensure component updates when new song selected, validate all controls are interactive",
+        "priority": "medium",
+        "dependencies": [
+          3
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create NowPlayingBar component structure and layout",
+            "description": "Set up the basic NowPlayingBar.tsx component with fixed bottom positioning and responsive layout structure",
+            "dependencies": [],
+            "details": "Create NowPlayingBar.tsx in src/components/ with a fixed bottom container using CSS/styled-components. Set up the basic layout with three sections: left (song info), center (playback controls), and right (volume/additional controls). Ensure the component is responsive and doesn't overlap with main content.",
+            "status": "pending",
+            "testStrategy": "Verify component renders at bottom of viewport, test responsive behavior on different screen sizes, ensure proper z-index and no content overlap"
+          },
+          {
+            "id": 2,
+            "title": "Implement song information display section",
+            "description": "Add the left section of the Now Playing bar that displays current song details including album art, title, and artist",
+            "dependencies": [
+              1
+            ],
+            "details": "Create the song info section with album art thumbnail (50x50px), song title with text truncation for long titles, artist name, and optional like button. Use the Song type interface from the project. Handle null state when no song is playing with appropriate placeholder or hidden state.",
+            "status": "pending",
+            "testStrategy": "Test with various song data including long titles, verify proper text truncation, ensure graceful handling of missing album art, test null song state"
+          },
+          {
+            "id": 3,
+            "title": "Build playback control buttons and functionality",
+            "description": "Implement the center section with play/pause, previous, next, shuffle, and repeat buttons with their respective handlers",
+            "dependencies": [
+              1
+            ],
+            "details": "Add control buttons using icon library (Material-UI or similar): previous track, play/pause toggle, next track, shuffle toggle, and repeat toggle. Implement state management for isPlaying, shuffle, and repeat modes. Create onClick handlers for each control that will integrate with the global state context later.",
+            "status": "pending",
+            "testStrategy": "Verify all buttons are clickable and update their visual state, test play/pause toggle functionality, ensure shuffle and repeat buttons show active states correctly"
+          },
+          {
+            "id": 4,
+            "title": "Create progress bar with time tracking simulation",
+            "description": "Implement the progress bar that simulates song playback progress with current time and duration display",
+            "dependencies": [
+              3
+            ],
+            "details": "Build a clickable progress bar component that shows playback progress. Implement the useEffect hook to simulate progress increment when playing (as shown in the task details). Add time displays showing current position and total duration in MM:SS format. Allow users to click on the progress bar to seek to different positions.",
+            "status": "pending",
+            "testStrategy": "Test progress bar updates smoothly during playback, verify seek functionality on click, ensure time displays update correctly, test auto-stop at song end"
+          },
+          {
+            "id": 5,
+            "title": "Add volume control and integrate with React Context",
+            "description": "Implement volume slider in the right section and connect the entire component to React Context for global state management",
+            "dependencies": [
+              2,
+              3,
+              4
+            ],
+            "details": "Add a volume slider (0-100) with mute button in the right section. Create or connect to existing React Context (AppContext) to share current song state, playback status, and control actions across the app. Ensure the NowPlayingBar receives song data from context and updates global state when controls are used. Add proper TypeScript types for all context interactions.",
+            "status": "pending",
+            "testStrategy": "Test volume slider updates and persists value, verify context integration works with other components, ensure playing a song from elsewhere updates the Now Playing bar"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Implement global state management for app-wide features",
+        "description": "Set up React Context API or state management solution to handle liked songs, playlists, current playing song, and search history across components",
+        "details": "1. Create AppContext.tsx with global state:\n```typescript\ninterface AppState {\n  currentSong: Song | null;\n  isPlaying: boolean;\n  likedSongs: Set<string>;\n  playlists: Playlist[];\n  searchHistory: string[];\n}\n\nconst AppContext = createContext<{\n  state: AppState;\n  actions: {\n    playSong: (song: Song) => void;\n    toggleLike: (songId: string) => void;\n    createPlaylist: (playlist: Playlist) => void;\n    addToPlaylist: (playlistId: string, song: Song) => void;\n  };\n}>(null);\n```\n2. Implement reducer for state updates\n3. Persist state to localStorage\n4. Wrap App component with context provider\n5. Create custom hooks for accessing state\n6. Migrate component local states to global state",
+        "testStrategy": "Verify state persists across navigation, test all actions update state correctly, ensure localStorage sync works, validate no state conflicts between components",
+        "priority": "high",
+        "dependencies": [
+          7
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Create AppContext and define global state interface",
+            "description": "Set up the AppContext.tsx file with TypeScript interfaces for AppState and context value structure",
+            "dependencies": [],
+            "details": "Create AppContext.tsx file and define the AppState interface with currentSong, isPlaying, likedSongs, playlists, and searchHistory properties. Also define the context value interface with state and actions objects. Use createContext from React to initialize the context with proper typing.",
+            "status": "pending",
+            "testStrategy": "Verify TypeScript interfaces compile without errors, ensure context can be imported in other components, validate that all required state properties are defined"
+          },
+          {
+            "id": 2,
+            "title": "Implement state reducer and action handlers",
+            "description": "Create a reducer function to handle all state updates and implement action creators for playSong, toggleLike, createPlaylist, and addToPlaylist",
+            "dependencies": [
+              1
+            ],
+            "details": "Implement a reducer using useReducer pattern to handle state updates immutably. Create action types enum and action creators for PLAY_SONG, TOGGLE_LIKE, CREATE_PLAYLIST, ADD_TO_PLAYLIST, and ADD_TO_SEARCH_HISTORY. Ensure proper state immutability when updating Sets and arrays.",
+            "status": "pending",
+            "testStrategy": "Unit test each reducer action to ensure state updates correctly, verify immutability is maintained, test edge cases like toggling likes on already liked songs"
+          },
+          {
+            "id": 3,
+            "title": "Add localStorage persistence layer",
+            "description": "Implement localStorage sync to persist liked songs, playlists, and search history across browser sessions",
+            "dependencies": [
+              2
+            ],
+            "details": "Create utility functions to serialize and deserialize state to/from localStorage. Handle Set serialization for likedSongs. Use useEffect to sync state changes to localStorage and initialize state from localStorage on mount. Add error handling for localStorage quota exceeded scenarios.",
+            "status": "pending",
+            "testStrategy": "Test state persists after page refresh, verify Set serialization works correctly, test localStorage quota limits, ensure graceful fallback when localStorage is unavailable"
+          },
+          {
+            "id": 4,
+            "title": "Create AppProvider component and wrap application",
+            "description": "Build the AppProvider component that uses the context and reducer, then wrap the main App component with it",
+            "dependencies": [
+              3
+            ],
+            "details": "Create AppProvider component that combines useReducer with the context provider. Initialize state from localStorage on mount. Memoize action handlers to prevent unnecessary re-renders. Wrap the App component in index.tsx or App.tsx with the AppProvider to make global state available throughout the app.",
+            "status": "pending",
+            "testStrategy": "Verify context is accessible in all child components, test that state updates propagate correctly, ensure no performance issues with re-renders"
+          },
+          {
+            "id": 5,
+            "title": "Create custom hooks and migrate component states",
+            "description": "Develop custom hooks like useAppState, useCurrentSong, useLikedSongs and migrate existing local states in components to use global state",
+            "dependencies": [
+              4
+            ],
+            "details": "Create custom hooks in separate files for better code organization: useAppState for general access, useCurrentSong for player components, useLikedSongs for like functionality. Update SongCard, HomePage, and Search components to use global state instead of local state. Remove redundant local state management code.",
+            "status": "pending",
+            "testStrategy": "Test each custom hook returns correct state and actions, verify components still function after migration, ensure no state synchronization issues between components"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Add accessibility features and keyboard navigation",
+        "description": "Implement comprehensive accessibility features including ARIA labels, keyboard navigation, focus management, and screen reader support throughout the application",
+        "details": "1. Add ARIA labels to all interactive elements:\n```typescript\n<button aria-label=\"Play song\" onClick={handlePlay}>\n<button aria-label={isLiked ? 'Unlike song' : 'Like song'}>\n```\n2. Implement keyboard navigation:\n   - Tab navigation through all interactive elements\n   - Enter/Space for button activation\n   - Arrow keys for list navigation\n3. Add focus indicators and skip links\n4. Implement live regions for dynamic content updates\n5. Ensure color contrast meets WCAG AA standards\n6. Add alt text for all images\n7. Test with screen readers (NVDA/JAWS)",
+        "testStrategy": "Test full keyboard navigation flow, verify screen reader announces all content correctly, validate WCAG compliance with automated tools, ensure focus management works properly",
+        "priority": "medium",
+        "dependencies": [
+          8
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement ARIA labels and semantic HTML structure",
+            "description": "Add comprehensive ARIA labels to all interactive elements and ensure proper semantic HTML structure throughout the application",
+            "dependencies": [],
+            "details": "Add aria-label attributes to all buttons, links, and interactive elements. Implement proper heading hierarchy (h1-h6), use semantic HTML5 elements (nav, main, section, article), and add role attributes where needed. Focus on SongCard, PlaylistCard, and navigation components. Ensure all form inputs have associated labels.",
+            "status": "pending",
+            "testStrategy": "Use axe DevTools and WAVE browser extensions to validate ARIA implementation. Test with screen readers (NVDA/JAWS) to ensure all elements are properly announced. Verify HTML validation passes."
+          },
+          {
+            "id": 2,
+            "title": "Implement keyboard navigation and focus management",
+            "description": "Add comprehensive keyboard navigation support including tab order, arrow key navigation, and proper focus management",
+            "dependencies": [
+              1
+            ],
+            "details": "Implement tab navigation through all interactive elements with logical tab order. Add arrow key navigation for lists (songs, playlists, search results). Implement Enter/Space key activation for buttons and links. Add focus trap for modals. Create custom focus indicators with proper contrast. Implement roving tabindex for complex components.",
+            "status": "pending",
+            "testStrategy": "Test complete keyboard-only navigation flow through entire app. Verify focus indicators are visible and meet contrast requirements. Test focus trap in modals. Ensure no keyboard traps exist."
+          },
+          {
+            "id": 3,
+            "title": "Add skip links and live regions for dynamic content",
+            "description": "Implement skip navigation links and ARIA live regions to announce dynamic content changes to screen reader users",
+            "dependencies": [
+              2
+            ],
+            "details": "Add skip to main content link at the beginning of the page. Implement ARIA live regions (aria-live='polite' or 'assertive') for dynamic updates like song playing status, like/unlike actions, and playlist additions. Add aria-busy for loading states. Implement status messages for form submissions and user actions. Ensure search results are announced properly.",
+            "status": "pending",
+            "testStrategy": "Test skip links functionality with keyboard navigation. Verify screen readers announce all dynamic content changes. Test live regions don't create excessive announcements."
+          },
+          {
+            "id": 4,
+            "title": "Ensure WCAG AA color contrast compliance",
+            "description": "Audit and fix all color contrast issues to meet WCAG AA standards throughout the application",
+            "dependencies": [
+              3
+            ],
+            "details": "Audit all text and background color combinations using contrast checking tools. Ensure minimum 4.5:1 contrast ratio for normal text and 3:1 for large text. Update theme colors if needed. Pay special attention to hover states, disabled states, and focus indicators. Document color palette with accessibility notes. Update any low-contrast UI elements.",
+            "status": "pending",
+            "testStrategy": "Use WebAIM Color Contrast Checker and browser DevTools to verify all color combinations. Test in high contrast mode. Validate with automated accessibility testing tools."
+          },
+          {
+            "id": 5,
+            "title": "Add alt text and conduct comprehensive accessibility testing",
+            "description": "Add descriptive alt text to all images and conduct thorough accessibility testing with multiple tools and screen readers",
+            "dependencies": [
+              4
+            ],
+            "details": "Add meaningful alt text to all album covers, artist images, and decorative images (use empty alt='' for decorative). Conduct full accessibility audit using axe DevTools, WAVE, and Lighthouse. Test with multiple screen readers (NVDA, JAWS, VoiceOver). Create accessibility testing checklist. Document any known issues and remediation plan. Ensure all interactive elements are reachable and usable.",
+            "status": "pending",
+            "testStrategy": "Manual testing with keyboard navigation and screen readers. Automated testing with multiple accessibility tools. User testing with assistive technology users if possible."
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Optimize performance and add loading states",
+        "description": "Implement performance optimizations for rendering large lists, add loading skeletons, implement virtualization for song lists, and ensure smooth animations",
+        "details": "1. Implement React.memo for SongCard components:\n```typescript\nexport default React.memo(SongCard, (prevProps, nextProps) => {\n  return prevProps.song.id === nextProps.song.id && \n         prevProps.song.isLiked === nextProps.song.isLiked;\n});\n```\n2. Add react-window for virtualizing long lists:\n```typescript\nimport { FixedSizeList } from 'react-window';\n```\n3. Create loading skeleton components\n4. Implement lazy loading for playlist images\n5. Add CSS transitions for smooth interactions\n6. Optimize re-renders with useCallback and useMemo\n7. Bundle splitting with React.lazy for routes\n8. Measure and optimize with React DevTools Profiler",
+        "testStrategy": "Measure render time with 100+ songs (target < 1s), verify virtualization works with scroll, test loading states appear/disappear correctly, ensure no janky animations",
+        "priority": "low",
+        "dependencies": [
+          9
+        ],
+        "status": "pending",
+        "subtasks": [
+          {
+            "id": 1,
+            "title": "Implement React.memo optimization for SongCard component",
+            "description": "Optimize SongCard component using React.memo to prevent unnecessary re-renders when props haven't changed",
+            "dependencies": [],
+            "details": "Wrap the SongCard component with React.memo and implement a custom comparison function that checks if song.id and song.isLiked have changed. This will prevent re-renders when parent components update but the song data remains the same.",
+            "status": "pending",
+            "testStrategy": "Use React DevTools Profiler to measure render count before and after optimization. Verify that SongCard only re-renders when song data or isLiked status changes."
+          },
+          {
+            "id": 2,
+            "title": "Add react-window for virtualizing song lists",
+            "description": "Implement list virtualization using react-window library to efficiently render large song lists",
+            "dependencies": [
+              1
+            ],
+            "details": "Install react-window and @types/react-window packages. Replace existing song list rendering with FixedSizeList component. Configure item height, list height, and implement row renderer function. Ensure smooth scrolling and proper item rendering.",
+            "status": "pending",
+            "testStrategy": "Test with 1000+ songs and verify only visible items are rendered in DOM. Check scroll performance and ensure no lag. Validate that all song interactions still work within virtualized list."
+          },
+          {
+            "id": 3,
+            "title": "Create loading skeleton components for better UX",
+            "description": "Build reusable skeleton loading components for songs, playlists, and other UI elements",
+            "dependencies": [],
+            "details": "Create SkeletonSongCard, SkeletonPlaylist, and SkeletonText components using CSS animations. Implement shimmer effect with gradient animation. Make components match the dimensions of actual content to prevent layout shift.",
+            "status": "pending",
+            "testStrategy": "Verify skeletons match actual component dimensions, test shimmer animation performance, ensure smooth transition from skeleton to loaded content without layout shifts."
+          },
+          {
+            "id": 4,
+            "title": "Implement lazy loading and performance optimizations",
+            "description": "Add lazy loading for images, implement useCallback/useMemo hooks, and configure code splitting",
+            "dependencies": [
+              1,
+              2,
+              3
+            ],
+            "details": "Implement intersection observer for playlist image lazy loading. Wrap event handlers with useCallback to prevent recreation. Use useMemo for expensive computations like filtering. Add React.lazy for route-based code splitting. Optimize bundle size with dynamic imports.",
+            "status": "pending",
+            "testStrategy": "Measure initial bundle size reduction, verify images load only when visible, check that memoized values don't recalculate unnecessarily, ensure lazy-loaded routes work correctly."
+          },
+          {
+            "id": 5,
+            "title": "Add smooth CSS transitions and measure performance",
+            "description": "Implement CSS transitions for all interactions and use React DevTools Profiler to measure and validate optimizations",
+            "dependencies": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "details": "Add CSS transitions for hover states, like animations, and page transitions. Use transform and opacity for GPU acceleration. Profile the app with React DevTools to identify remaining bottlenecks. Document performance metrics and ensure render time < 1s for 100+ songs.",
+            "status": "pending",
+            "testStrategy": "Test all animations at 60fps, measure render time with React Profiler for various list sizes, verify no janky animations on slower devices, validate all performance targets are met."
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "created": "2026-02-11T08:52:33.340Z",
+      "updated": "2026-02-11T08:52:33.340Z",
+      "description": "Tasks for master context"
+    }
+  }
+}

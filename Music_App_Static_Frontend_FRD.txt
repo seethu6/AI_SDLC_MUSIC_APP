@@ -1,0 +1,148 @@
+
+FUNCTIONAL REQUIREMENTS DOCUMENT (FRD)
+Module: Music App – Static Frontend Module
+Application: Custom Music Streaming Application
+
+---
+
+1. Introduction
+
+1.1 Purpose of Documentation
+This FRD defines the requirements for the static frontend of the Music App. The application will have all UI components functional, using dummy data.
+
+1.2 Problem Statement
+Users should be able to navigate the app, browse songs, create playlists, like songs, and interact with the UI without backend connectivity.
+
+1.3 High-Level User Stories
+- Browse a list of songs with dummy data.
+- Click a song card to see Now Playing UI update.
+- Create/view playlists using dummy items.
+- Search/filter songs locally using frontend logic.
+- Like/unlike songs (state maintained in frontend).
+
+1.4 Objectives of the Solution
+- Fully functional static UI
+- Interactive components: cards, search, playlists, like buttons
+- Navigation between screens simulated using React Router or similar
+- Dummy data used to represent songs, playlists, artists
+
+1.5 Out of Scope
+- Real backend integration
+- Real-time streaming
+- User authentication
+- Payment/subscription systems
+
+1.6 Risks and Assumptions
+Risks:
+- UI may behave differently once backend integrated
+- Large dummy data sets may affect frontend performance
+Assumptions:
+- Frontend framework: React + TypeScript (optional plain JS)
+- Dummy data stored in JSON or JS objects
+
+---
+
+2. System / Solution Overview
+Frontend-only implementation:
+- Home Screen: Song list, featured playlists
+- Search Screen: Filterable dummy song list
+- Playlist Screen: Create/view playlists with dummy songs
+- Now Playing Component: Display current song from dummy data
+- Interactions: Like, add to playlist, search
+
+2.3 Dependencies and Change Impacts
+External Dependencies:
+- UI libraries (Material-UI, Tailwind CSS, Bootstrap)
+- React Router for navigation
+Internal Dependencies:
+- Components: SongCard, PlaylistCard, SearchBar, NowPlayingBar
+- Dummy JSON files or JS objects
+External Change Impacts:
+- UI library version changes
+- Frontend framework changes
+Internal Change Impacts:
+- Component updates
+- Dummy data structure changes
+
+---
+
+3. Functional Specifications
+
+3.1 Use Case – Browse Songs
+Goal: Display song list from dummy data
+Actors (Write): User interacts with UI
+Actors (Read): User views UI
+Precondition: App loaded
+Steps: Render song cards → Click → Highlight selection
+Postcondition: Selected song highlighted in Now Playing component
+Summary: Allows browsing of dummy songs
+
+3.2 Use Case – Create Playlist
+Goal: Create a playlist using dummy songs
+Actors (Write): User interacts with playlist form
+Actors (Read): User views playlist
+Precondition: App loaded
+Steps: Click “Create Playlist” → Enter name → Add dummy songs → Save
+Postcondition: Playlist visible in frontend UI
+Summary: Enables playlist creation with dummy data
+
+3.3 Functional Requirements
+1. Display song lists using dummy data
+2. Filter/search songs locally
+3. Show playlist creation form using dummy items
+4. Like/unlike functionality (frontend only)
+5. Navigation between Home, Search, Playlist, and Now Playing components
+
+3.4 Field Level Specifications
+Form Elements:
+Field: Playlist Name | Type: Text | Mandatory: Yes | Default: “My Playlist” | Data Source: Frontend state
+Field: Search | Type: Text | Mandatory: No | Default: Empty | Data Source: Dummy song array
+Field: Like Button | Type: Button/Icon | Mandatory: No | Default: Empty heart | Data Source: Frontend state
+
+Business Rules:
+Field: Playlist Name | Validation: Not empty | Error Message: “Enter playlist name” | Notes: Frontend only
+Field: Search | Validation: Accept text | Error Message: NA | Notes: Filter applied locally
+
+Buttons & Icons:
+Play | Tooltip: Play song | Visible: Always | Enable Condition: Song selected | Action: Highlight song | Notes: Dummy only
+Like | Tooltip: Like song | Visible: Always | Enable Condition: Song displayed | Action: Toggle like state | Notes: Frontend state
+Add to Playlist | Tooltip: Add | Visible: Always | Enable Condition: Playlist exists | Action: Add dummy song | Notes: State updated in frontend
+
+Inputs & Outputs:
+Input: Search term | Output: Filtered song list | Dependency: Dummy data array | Criteria: Frontend filter | Remarks: No backend
+Input: Playlist name | Output: Playlist added | Dependency: Dummy songs | Criteria: Non-empty | Remarks: State stored in memory
+
+---
+
+3.5 Non-Functional Requirements
+Performance: Render lists with < 1s delay for 100 dummy items
+Accessibility: Keyboard navigation, screen reader support
+Scalability: Component-based design for easy integration later
+
+3.6 Possible Edge Cases
+Empty playlist: Show “No songs added” message
+No search results: Show “No results” UI
+Like button toggling: Toggle icon state
+
+---
+
+4. Appendix
+Definitions: Dummy data – Placeholder data used for static frontend
+Acronyms: FRD – Functional Requirements Document
+
+---
+
+5. Open Questions
+1. Should dummy playlists have default songs pre-populated?
+2. Should the Now Playing bar simulate progress?
+3. Should animations/transitions be included for interactions?
+
+---
+
+Self-Review & Coverage Summary
+- All screens and UI flows covered for static frontend
+- Functional buttons and forms defined with dummy data
+- Edge cases and search/playlist interactions included
+- Ready for frontend developers to implement using React/JS
+
+Document End.

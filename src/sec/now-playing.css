@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root{--primary:#9333EA;--primary-light:#F3E8FF;--text-main:#000000;--text-muted:#333333;--bg-light:#F9FAFB;--border-color:#E5E7EB}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#fff;color:var(--text-main)}
+.sonic-container{max-width:1200px;margin:0 auto;padding:0 20px}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--border-color)}
+.brand-name{font-weight:700;font-size:20px;color:var(--primary)}
+.main-content{display:grid;grid-template-columns:1fr 320px;gap:40px;padding:60px 0}
+.album-card{width:100%;max-width:400px;text-align:center}
+.album-art-container{position:relative;width:100%;aspect-ratio:1;border-radius:16px;overflow:hidden;box-shadow:0 20px 25px rgba(0,0,0,0.1);margin-bottom:32px}
+.album-art{width:100%;height:100%;object-fit:cover}
+.track-info h1{font-size:28px;font-weight:700;margin-bottom:8px}
+.artist-info{color:var(--text-muted);font-size:14px;margin-bottom:8px}
+.progress-container{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.progress-bar{flex:1;height:4px;background:var(--border-color);border-radius:2px;position:relative}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--primary),#F97316);width:0}
+.control-buttons{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.playlist-section{background:#fff;border-radius:12px;padding:12px}
+.song-list{display:flex;flex-direction:column;gap:8px}
+.song-item{display:flex;align-items:center;gap:12px;padding:8px;border-radius:8px}
+.song-item.active{background:rgba(147,51,234,0.06)}
+.control-btn{background:none;border:none;font-size:20px;cursor:pointer;padding:8px 12px;border-radius:6px;transition:all 0.2s;color:rgba(255,255,255,0.9)}
+.control-btn:hover{background:rgba(255,255,255,0.15);transform:scale(1.1);color:#ffffff}
+.control-btn.active{color:#00d1ff;background:rgba(0,209,255,0.2)}
+.control-btn-primary{background:#00d1ff;border:none;font-size:24px;cursor:pointer;padding:12px 16px;border-radius:50%;transition:all 0.2s;color:white;display:flex;align-items:center;justify-content:center;width:48px;height:48px}
+.control-btn-primary:hover{background:#00b8e6;transform:scale(1.05)}
+.volume-slider{z-index:1001}
+.volume-slider input[type="range"]{-webkit-appearance:none;appearance:none;background:#e0e0e0;height:4px;border-radius:2px}
+.volume-slider input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:12px;height:12px;border-radius:50%;background:#00d1ff;cursor:pointer}
+.volume-slider input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#00d1ff;cursor:pointer;border:none}
+
+/* Player Bar Base Styles */
+.player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-top: 2px solid rgba(255,255,255,0.1);
+  padding: 12px 24px;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+.player-bar .sonic-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.player-bar .mini-art {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 2px solid rgba(255,255,255,0.1);
+}
+
+.player-bar .control-btn-primary {
+  box-shadow: 0 4px 12px rgba(0, 209, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.player-bar .control-btn-primary:hover {
+  box-shadow: 0 6px 16px rgba(0, 209, 255, 0.6);
+}
+
+@media (max-width: 1024px) {
+  .player-bar {
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .player-bar {
+    padding: 8px 15px;
+  }
+  
+  .player-bar .sonic-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .player-left {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .playback-controls {
+    order: -1;
+    width: 100%;
+    justify-content: center !important;
+    gap: 12px !important;
+  }
+  
+  .control-btn {
+    font-size: 18px;
+    padding: 6px 10px;
+  }
+  
+  .control-btn-primary {
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+  }
+  
+  .player-right {
+    position: absolute;
+    right: 15px;
+    top: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .player-bar .sonic-container > div {
+    font-size: 0.8rem;
+  }
+  
+  .control-btn {
+    font-size: 16px;
+    padding: 4px 8px;
+  }
+  
+  .control-btn-primary {
+    font-size: 18px;
+    width: 36px;
+    height: 36px;
+  }
+}

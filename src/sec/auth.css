@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 440px;
+  padding: 20px;
+  margin: 40px auto;
+}
+
+.login-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.logo-section { display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:24px }
+.logo-icon { background-color:#9d5ce5; width:32px; height:32px; border-radius:6px; display:flex; align-items:center; justify-content:center }
+.logo-text { color:#9d5ce5; font-weight:700; font-size:20px }
+
+.welcome-title { font-size:24px; font-weight:700; margin-bottom:8px; color:#000000 }
+.welcome-subtitle { font-size:14px; color:#6b7280; margin-bottom:24px }
+.tab-switcher { display:inline-flex; background:#f3f4f6; padding:4px; border-radius:8px; margin-bottom:32px }
+.tab-btn { border:none; background:transparent; padding:8px 20px; border-radius:6px; font-size:14px; font-weight:600; cursor:pointer; color:#666 }
+.tab-btn.active { background:#9d5ce5; color:white }
+
+.login-form { text-align:left }
+.form-group { margin-bottom:16px }
+.form-group label { display:block; font-size:13px; font-weight:600; margin-bottom:8px; color:#333 }
+.input-wrapper { position:relative; display:flex; align-items:center }
+.input-wrapper input { width:100%; padding:10px 12px; padding-left:36px; border:1px solid #e5e7eb; border-radius:6px; font-size:14px }
+.input-wrapper input[type="password"] { padding-left:12px; padding-right:36px }
+.input-icon { position:absolute; left:12px; color:#999 }
+.password-toggle { position:absolute; right:12px; color:#999; cursor:pointer }
+
+.forgot-password { text-align:right; margin-bottom:24px }
+.forgot-password a { font-size:12px; color:#9d5ce5; text-decoration:none; font-weight:500 }
+.submit-btn { width:100%; background-color:#9d5ce5; color:white; border:none; padding:12px; border-radius:8px; font-size:15px; font-weight:600; cursor:pointer }
+.divider { position:relative; text-align:center; margin:24px 0 }
+.divider::before { content:""; position:absolute; top:50%; left:0; right:0; height:1px; background:#e5e7eb }
+.divider span { position:relative; background:white; padding:0 12px; font-size:11px; color:#999 }
+.social-buttons { display:flex; flex-direction:column; gap:12px; margin-bottom:24px }
+.social-btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:10px; border:1px solid #e5e7eb; border-radius:8px; background:white; font-size:14px; font-weight:500; color:#333; cursor:pointer }
+.footer-text { font-size:12px; color:#888; line-height:1.6 }
+.footer-text a { color:#9d5ce5; text-decoration:none }
+.error-message { background:#fee; border:1px solid #fcc; color:#c33; padding:10px; border-radius:6px; margin-bottom:12px; font-size:13px; text-align:left }

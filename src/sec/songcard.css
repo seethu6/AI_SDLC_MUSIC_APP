@@ -1,0 +1,97 @@
+.song-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  color: #000;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+.song-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 209, 255, 0.15);
+  border-color: #00d1ff;
+}
+.song-card:focus { outline: 2px solid rgba(59,130,246,0.4); }
+.song-card .cover {
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+  background-color: #f3f4f6;
+  position: relative;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 2px solid rgba(255,255,255,0.3);
+}
+.song-card .play-btn {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  background: linear-gradient(135deg, #00d1ff 0%, #00b8e6 100%);
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 209, 255, 0.4);
+}
+.song-card .play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 209, 255, 0.6);
+}
+.song-card .meta { flex: 1; }
+.song-card .title { font-weight: 700; font-size: 14px; color: #000000 }
+.song-card .artist { font-size: 13px; color: #333333 }
+.song-card .actions { display:flex; align-items:center; gap:8px }
+.like-btn { background: transparent; border: none; cursor: pointer; font-size: 16px }
+.like-btn.liked { color: #ef4444 }
+.duration { font-size: 12px; color: #333333 }
+
+@media (max-width: 768px) {
+  .song-card {
+    padding: 8px;
+    gap: 10px;
+  }
+  
+  .song-card .cover {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .song-card .title {
+    font-size: 13px;
+  }
+  
+  .song-card .artist {
+    font-size: 12px;
+  }
+  
+  .song-card .play-btn {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .song-card .cover {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .song-card .title {
+    font-size: 12px;
+  }
+  
+  .song-card .artist,
+  .duration {
+    font-size: 11px;
+  }
+}

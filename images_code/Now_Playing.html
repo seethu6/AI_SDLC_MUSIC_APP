@@ -1,0 +1,713 @@
+<div class="sonic-container">
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="24" rx="6" fill="#9333EA"/>
+          <path d="M9 17V7L17 5V15" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="7" cy="17" r="2" fill="white"/>
+          <circle cx="15" cy="15" r="2" fill="white"/>
+        </svg>
+        <span class="brand-name">SonicStream</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Browse</a></li>
+        <li><a href="#">Now Playing</a></li>
+        <li><a href="#">Playlists</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <div class="search-bar">
+        <input type="text" placeholder="Search songs...">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      </div>
+      <img src="https://csspicker.dev/api/image/?q=portrait+man&image_type=photo" alt="User" class="user-avatar">
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="player-section">
+      <div class="album-card">
+        <div class="album-art-container">
+          <img src="https://csspicker.dev/api/image/?q=space+nebula+spaceship&image_type=photo" alt="Starlight Odyssey" class="album-art">
+          <div class="art-overlay">
+            <h3>STARLIGHT ODYSSEY</h3>
+            <p>COSMIC VOYAGER</p>
+          </div>
+        </div>
+        
+        <div class="track-info">
+          <h1>Starlight Odyssey</h1>
+          <p class="artist-info">Cosmic Voyager • Galactic Grooves</p>
+          <div class="bitrate">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6M6 20V10M18 20V4"/></svg>
+            <span>320 kbps</span>
+          </div>
+        </div>
+
+        <div class="playback-controls">
+          <div class="progress-container">
+            <span class="time">1:30</span>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 40%;"></div>
+              <div class="progress-knob" style="left: 40%;"></div>
+            </div>
+            <span class="time">4:00</span>
+          </div>
+
+          <div class="control-buttons">
+            <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg></button>
+            <button class="icon-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg></button>
+            <button class="play-pause-btn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9333EA" stroke-width="2"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+            </button>
+            <button class="icon-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg></button>
+            <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></button>
+          </div>
+
+          <div class="volume-controls">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+            <div class="volume-bar">
+              <div class="volume-fill" style="width: 30%;"></div>
+              <div class="volume-knob" style="left: 30%;"></div>
+            </div>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="playlist-section">
+      <div class="playlist-header">
+        <h2>Now Playing</h2>
+        <div class="playlist-actions">
+          <button class="text-btn">+ New Playlist</button>
+        </div>
+      </div>
+
+      <div class="tab-container">
+        <button class="tab active">Playlist</button>
+        <button class="tab">Queue</button>
+      </div>
+
+      <div class="playlist-toolbar">
+        <button class="tool-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg> Edit</button>
+        <button class="tool-btn delete"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg> Delete</button>
+      </div>
+
+      <div class="song-list">
+        <div class="song-item">
+          <div class="song-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+          <div class="song-details">
+            <span class="song-name">Neon Dreams</span>
+            <span class="song-artist">Synthwave Siren</span>
+          </div>
+          <span class="song-duration">3:30</span>
+        </div>
+        <div class="song-item active">
+          <div class="song-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+          <div class="song-details">
+            <span class="song-name">Starlight Odyssey</span>
+            <span class="song-artist">Cosmic Voyager</span>
+          </div>
+          <span class="song-duration">4:00</span>
+        </div>
+        <div class="song-item">
+          <div class="song-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+          <div class="song-details">
+            <span class="song-name">Midnight Serenade</span>
+            <span class="song-artist">Lunar Lullaby</span>
+          </div>
+          <span class="song-duration">3:00</span>
+        </div>
+        <div class="song-item">
+          <div class="song-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+          <div class="song-details">
+            <span class="song-name">Echoes of Tomorrow</span>
+            <span class="song-artist">Future Folk</span>
+          </div>
+          <span class="song-duration">4:30</span>
+        </div>
+        <div class="song-item">
+          <div class="song-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+          <div class="song-details">
+            <span class="song-name">Rhythmic Pulse</span>
+            <span class="song-artist">Beat Maestro</span>
+          </div>
+          <span class="song-duration">3:20</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="24" height="24" rx="6" fill="#9333EA"/>
+            <path d="M9 17V7L17 5V15" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="7" cy="17" r="2" fill="white"/>
+            <circle cx="15" cy="15" r="2" fill="white"/>
+          </svg>
+          <span class="brand-name">SonicStream</span>
+        </div>
+        <p class="footer-desc">Experience seamless music streaming and personalized playlists.</p>
+        <div class="social-links">
+          <a href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+          <a href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+          <a href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          <a href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+          <a href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="link-group">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="link-group">
+          <h4>Support</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Help Center</a>
+        </div>
+        <div class="link-group">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SonicStream. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+  :root {
+    --primary: #9333EA;
+    --primary-light: #F3E8FF;
+    --text-main: #1F2937;
+    --text-muted: #6B7280;
+    --bg-light: #F9FAFB;
+    --border-color: #E5E7EB;
+    --white: #FFFFFF;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FFFFFF;
+    color: var(--text-main);
+    line-height: 1.5;
+  }
+
+  .sonic-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .nav-left, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand-name {
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--primary);
+  }
+
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+
+  .nav-links a.active, .nav-links a:hover {
+    color: var(--text-main);
+  }
+
+  .search-bar {
+    position: relative;
+    width: 240px;
+  }
+
+  .search-bar input {
+    width: 100%;
+    padding: 8px 12px 8px 36px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: var(--bg-light);
+    outline: none;
+  }
+
+  .search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+  }
+
+  .user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  /* Main Content */
+  .main-content {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 40px;
+    padding: 60px 0;
+  }
+
+  /* Player Section */
+  .player-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-light);
+    border-radius: 24px;
+    padding: 40px;
+  }
+
+  .album-card {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+
+  .album-art-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    margin-bottom: 32px;
+  }
+
+  .album-art {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .art-overlay {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    right: 0;
+    color: white;
+  }
+
+  .art-overlay h3 {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+  }
+
+  .art-overlay p {
+    font-size: 10px;
+    opacity: 0.8;
+    letter-spacing: 1px;
+  }
+
+  .track-info h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .artist-info {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .bitrate {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-bottom: 24px;
+  }
+
+  /* Progress Bar */
+  .progress-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .time {
+    font-size: 12px;
+    color: var(--text-muted);
+    min-width: 30px;
+  }
+
+  .progress-bar {
+    flex: 1;
+    height: 4px;
+    background-color: var(--border-color);
+    border-radius: 2px;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .progress-fill {
+    height: 100%;
+    background-color: var(--primary);
+    border-radius: 2px;
+  }
+
+  .progress-knob {
+    width: 12px;
+    height: 12px;
+    background-color: var(--white);
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Controls */
+  .control-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+
+  .icon-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .icon-btn:hover {
+    color: var(--primary);
+  }
+
+  .play-pause-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--primary-light);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+  .play-pause-btn:hover {
+    transform: scale(1.05);
+  }
+
+  .volume-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--text-muted);
+  }
+
+  .volume-bar {
+    width: 100px;
+    height: 4px;
+    background-color: var(--border-color);
+    border-radius: 2px;
+    position: relative;
+  }
+
+  .volume-fill {
+    height: 100%;
+    background-color: var(--primary);
+    border-radius: 2px;
+  }
+
+  .volume-knob {
+    width: 10px;
+    height: 10px;
+    background-color: var(--white);
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Playlist Section */
+  .playlist-section {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .playlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .playlist-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .text-btn {
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+  }
+
+  .tab-container {
+    display: flex;
+    background-color: var(--bg-light);
+    padding: 4px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+
+  .tab {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    background: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-radius: 6px;
+  }
+
+  .tab.active {
+    background-color: var(--white);
+    color: var(--text-main);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+
+  .playlist-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .tool-btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-main);
+    cursor: pointer;
+  }
+
+  .tool-btn.delete {
+    color: #EF4444;
+    border-color: #FEE2E2;
+  }
+
+  .song-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .song-item {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .song-item:hover {
+    background-color: var(--bg-light);
+  }
+
+  .song-item.active {
+    background-color: var(--primary-light);
+  }
+
+  .song-icon {
+    color: var(--text-muted);
+    margin-right: 12px;
+  }
+
+  .song-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .song-name {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .song-artist {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  .song-duration {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* Footer */
+  .footer {
+    padding: 60px 0 40px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+  }
+
+  .footer-brand {
+    max-width: 300px;
+  }
+
+  .footer-desc {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin: 16px 0 24px;
+  }
+
+  .social-links {
+    display: flex;
+    gap: 16px;
+  }
+
+  .social-links a {
+    color: var(--text-muted);
+    transition: color 0.2s;
+  }
+
+  .social-links a:hover {
+    color: var(--primary);
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 80px;
+  }
+
+  .link-group h4 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  .link-group a {
+    display: block;
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 12px;
+    transition: color 0.2s;
+  }
+
+  .link-group a:hover {
+    color: var(--primary);
+  }
+
+  .footer-bottom {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 12px;
+  }
+
+  /* Responsive */
+  @media (max-width: 992px) {
+    .main-content {
+      grid-template-columns: 1fr;
+    }
+    .footer-top {
+      flex-direction: column;
+      gap: 40px;
+    }
+    .footer-links {
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .nav-links {
+      display: none;
+    }
+    .search-bar {
+      width: 150px;
+    }
+  }
+</style>

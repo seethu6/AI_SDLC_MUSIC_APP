@@ -1,0 +1,190 @@
+1. Page Layout & Header
+
+Components:
+
+Top navigation bar
+
+Logo + Name: SonicStream (purple: #7C4DFF)
+
+Menu items: Browse, Now Playing, Playlists, Admin
+
+Search bar on right side
+
+User profile icon
+
+Tasks:
+
+Create a top navbar component.
+
+Style navbar with flex layout: logo left, menu center, search & profile right.
+
+Set background: white, font: dark (#111827), hover effect on menu items.
+
+Search input: rounded, light grey border (#E5E7EB), placeholder text: "Search songs…".
+
+2. Page Title
+
+Text: Admin – Song Management
+Style: Bold, center-left aligned, font-size large (~24–28px), black (#111827).
+
+Tasks:
+
+Add page header below navbar.
+
+Style with proper margins from navbar.
+
+3. Upload New Song Section
+
+Card Layout:
+
+Background: white (#FFFFFF), subtle shadow (#E5E7EB)
+
+Border radius: 8px
+
+Padding: 24px
+
+Fields & Inputs:
+
+Song Title – text input, placeholder: "Enter song title"
+
+Artist Name – text input, placeholder: "Enter artist name"
+
+Album Title – text input, placeholder: "Enter album title"
+
+Genre – text input, placeholder: "e.g., Electronic, Indie, Pop"
+
+Audio File – file input
+
+Buttons:
+
+Bulk Upload – outline, grey (#F3F4F6)
+
+Upload Song – filled, purple (#7C4DFF), white text
+
+Tasks:
+
+Create a card component for the form.
+
+Add responsive input fields in two-column layout:
+
+Left column: Song Title, Album Title
+
+Right column: Artist Name, Genre
+
+Add file input below fields.
+
+Add two buttons at the bottom right, with correct spacing and hover effects.
+
+4. Existing Songs Section
+
+Card Layout:
+
+Table inside a white card (#FFFFFF)
+
+Shadow: subtle (#E5E7EB)
+
+Padding: 16px
+
+Border radius: 8px
+
+Table Columns:
+
+Title
+
+Artist
+
+Album
+
+Duration
+
+Status
+
+Actions
+
+Rows & Status:
+
+Live – green label, background: #DCFCE7, text: #166534
+
+Processing – blue label, background: #DBEAFE, text: #1D4ED8
+
+Draft – grey label, background: #F3F4F6, text: #6B7280
+
+Action Buttons per row:
+
+Edit – outlined grey button
+
+Delete – red button (#EF4444), white text
+
+Tasks:
+
+Create a table component inside a card.
+
+Implement search input above table: placeholder "Search songs, artists, or albums…"
+
+Add pagination at the bottom: Previous / Next buttons
+
+Style rows and status labels with the mentioned colors.
+
+Add hover effect for table rows.
+
+5. Footer
+
+Sections:
+
+Left: Logo + tagline – "Experience seamless music streaming…"
+
+Company: About Us, Careers, Contact
+
+Support: FAQ, Help Center
+
+Legal: Privacy Policy, Terms of Service
+
+Social Icons: GitHub, Twitter, LinkedIn, Instagram, Facebook
+
+Tasks:
+
+Create a footer component with grid layout (responsive).
+
+Style with white background (#FFFFFF), grey text (#6B7280).
+
+Add social media icons with hover color change (#7C4DFF).
+
+6. Colors & Fonts
+
+Primary Purple: #7C4DFF (buttons, logo)
+
+Background: #F9FAFB (page background)
+
+Cards: #FFFFFF
+
+Table Status:
+
+Live: #DCFCE7 / #166534
+
+Processing: #DBEAFE / #1D4ED8
+
+Draft: #F3F4F6 / #6B7280
+
+Action Delete: #EF4444 / #FFFFFF
+
+Text: #111827
+
+Font: Inter / Sans-serif
+
+7. Responsiveness
+
+Navbar items collapse to hamburger on small screens.
+
+Form fields stack vertically on mobile.
+
+Table scrollable horizontally if content overflows.
+
+8. Interactions
+
+Buttons hover effects (slightly darker shade)
+
+Search input filters table in real-time
+
+Edit/Delete buttons: onClick handlers
+
+Upload form: validation for empty fields and file format

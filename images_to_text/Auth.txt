@@ -1,0 +1,201 @@
+1️. Main Container
+
+Task: Create a centered card container for the login form.
+
+Layout:
+
+Vertically and horizontally centered in the page.
+
+White background, subtle shadow, rounded corners (border-radius ~12px).
+
+Padding around content.
+
+CSS Colors & Styles:
+
+Background: #FFFFFF
+
+Shadow: box-shadow: 0px 4px 20px rgba(0,0,0,0.1)
+
+Rounded corners: border-radius: 12px
+
+Max width: ~400px
+
+2️. Logo and Heading
+
+Task: Add logo + app name.
+
+Layout:
+
+Logo above heading.
+
+Heading: "Welcome Back to SonicStream"
+
+Center aligned.
+
+Sub-images/Icons:
+
+Logo is a music note icon in purple.
+
+Styles:
+
+Logo background: #8B5CF6 (purple)
+
+Heading: Bold, font-size ~24px
+
+Text color: #000000
+
+3️. Toggle Buttons (Login / Register)
+
+Task: Add toggle buttons for switching between Login and Register.
+
+Layout:
+
+Horizontal, Login selected by default.
+
+Styles:
+
+Active button: Purple background #8B5CF6, white text
+
+Inactive: Transparent background, black text
+
+Rounded corners
+
+Hover effect: Slightly darker purple
+
+4️. Input Fields
+
+Task: Create form inputs for:
+
+Email or Username
+
+Password (with show/hide icon)
+
+Layout:
+
+Inputs stacked vertically.
+
+Placeholder text: gray #9CA3AF
+
+Icon inside input: left aligned for email
+
+Password eye icon: right aligned inside field
+
+Styles:
+
+Border: 1px solid #D1D5DB (gray)
+
+Padding: 0.5rem - 0.75rem
+
+Rounded corners: 6px
+
+Focus: Border color changes to purple #8B5CF6
+
+5️. Forgot Password Link
+
+Task: Add clickable link under password input.
+
+Layout:
+
+Right-aligned
+
+Styles:
+
+Text color: Purple #8B5CF6
+
+Font size ~12px
+
+Hover effect: underline
+
+6️. Login Button
+
+Task: Main login button.
+
+Layout:
+
+Full width under input fields.
+
+Styles:
+
+Background: Purple #8B5CF6
+
+Text: White, Bold
+
+Rounded corners: 6px
+
+Hover: Slightly darker purple
+
+7️. OR Separator
+
+Task: Add horizontal separator with text "OR CONTINUE WITH".
+
+Layout:
+
+Center text with horizontal lines on either side.
+
+Styles:
+
+Line color: light gray #D1D5DB
+
+Text color: gray #6B7280
+
+Font size: 12px
+
+8️. Social Login Buttons
+
+Task: Buttons for:
+
+Continue with Google
+
+Continue with Facebook
+
+Layout:
+
+Full width, stacked vertically
+
+Icons on left side of text
+
+Styles:
+
+Background: White
+
+Border: 1px solid #D1D5DB
+
+Rounded corners: 6px
+
+Text color: black
+
+Hover: subtle shadow
+
+9️. Privacy & Terms Text
+
+Task: Add small text at bottom.
+
+Layout:
+
+Center aligned, below social buttons
+
+Clickable links for Privacy Policy & Terms of Service
+
+Styles:
+
+Font size: 12px
+
+Text color: gray #6B7280
+
+Links: Purple #8B5CF6
+
+10️. Page Background
+
+Task: Ensure background is simple and light to highlight card.
+
+Style: #F9FAFB (very light gray)
+
+ Optional Enhancements / Interactions
+
+Show/hide password toggle for password field.
+
+Hover/focus states for buttons and inputs.
+
+Responsive design: Center card on desktop and mobile.
+
+Form validation: email format, password required.

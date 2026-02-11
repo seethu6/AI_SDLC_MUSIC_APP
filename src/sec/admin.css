@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root{--primary-color:#8B5CF6;--bg-color:#FFFFFF;--text-main:#000000;--text-muted:#333333;--border-color:#E5E7EB}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#ffffff;color:#000000}
+.admin-container{max-width:1200px;margin:0 auto;padding:40px 20px;background:#ffffff;min-height:100vh;color:#000000}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--border-color)}
+.page-title{text-align:center;font-size:32px;font-weight:800;margin-bottom:48px;color:#000000}
+.card{background:#fff;border:1px solid var(--border-color);border-radius:12px;padding:32px;margin-bottom:60px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+.file-drop-zone{height:120px;border:2px dashed var(--border-color);border-radius:8px;background:#F9FAFB;margin-top:4px}
+.songs-table{width:100%;border-collapse:collapse;color:#000000}
+.songs-table th{padding:12px;border-bottom:1px solid #f3f4f6;color:#000000;font-weight:700}
+.songs-table td{padding:12px;border-bottom:1px solid #f3f4f6;color:#000000}
+.songs-table input{color:#000000}
+label{color:#000000;font-weight:500}
+input{color:#000000;border:1px solid var(--border-color);padding:10px;border-radius:8px}
+input::placeholder{color:#999999}
+button{cursor:pointer}
+.status-badge.live{background:#ECFDF5;color:#059669;padding:6px 10px;border-radius:999px}
+.status-badge.processing{background:#FEF3C7;color:#B45309;padding:6px 10px;border-radius:999px}
+.status-badge.draft{background:#F3F4F6;color:#4B5563;padding:6px 10px;border-radius:999px}
+
+@media (max-width: 1024px) {
+  .admin-container {
+    padding: 20px 15px;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-container {
+    padding: 15px 10px;
+  }
+  
+  .page-title {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+  
+  .card {
+    padding: 20px;
+  }
+  
+  .songs-table {
+    font-size: 0.85rem;
+  }
+  
+  .songs-table th,
+  .songs-table td {
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 20px;
+  }
+  
+  .card {
+    padding: 15px;
+  }
+  
+  .songs-table {
+    display: block;
+    overflow-x: auto;
+  }
+}

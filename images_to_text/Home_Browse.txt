@@ -1,0 +1,159 @@
+1️. Header
+
+Components / Features
+
+Header component
+
+Logo (SVG/Image)
+
+Navigation links: Login, Register
+
+Search bar
+
+Sign Up button (Primary color #00CFFF)
+
+Tasks
+
+ Create Header component with flexbox layout
+
+ Implement responsive navigation (desktop: links visible; mobile: hamburger menu)
+
+ Style Sign Up button with hover effect
+
+ Add Search input with placeholder “Search songs…”
+
+ Sticky header on scroll
+
+2️. Hero Section
+
+Components / Features
+
+Hero image (Neon Dreams)
+
+Headline: "Your Soundtrack, Limitless."
+
+Description paragraph
+
+CTA button: "Start Streaming Now"
+
+Tasks
+
+ Create Hero component
+
+ Layout: image left, text right on desktop; stacked on mobile
+
+ Style headline, paragraph, and button (primary blue #00CFFF)
+
+ Add hover animation to button (scale or color change)
+
+3️. Featured Playlists
+
+Components / Features
+
+Horizontal scrollable carousel or grid
+
+Cards with: image, playlist title, number of songs
+
+Tasks
+
+ Create FeaturedPlaylists component
+
+ Build 5 cards with rounded corners, shadow
+
+ Implement horizontal scroll for smaller screens
+
+ Add hover effect (scale / shadow)
+
+ Make fully responsive
+
+4️. New Releases
+
+Components / Features
+
+Grid layout with 8 album cards (2 rows × 4 columns desktop)
+
+Each card: image, album title, artist name
+
+Tasks
+
+ Create NewReleases component
+
+ Build album cards with consistent spacing and rounded corners
+
+ Add hover effect (shadow or icon)
+
+ Responsive: stack 1–2 cards per row on mobile
+
+5️. Explore Genres
+
+Components / Features
+
+Grid layout with 9 genre cards (icons + names)
+
+Tasks
+
+ Create ExploreGenres component
+
+ Build cards with icon + genre name
+
+ Hover effect (shadow/color change)
+
+ Responsive layout (1–5 cards per row based on screen size)
+
+6️. CTA Banner
+
+Components / Features
+
+Banner text: "Your Music, Your Rules."
+
+Button: "Create Playlist"
+
+Tasks
+
+ Create CTASection component
+
+ Style banner with light background (#E6F7FF)
+
+ Add button hover effect
+
+ Ensure spacing matches hero section
+
+7️. Footer
+
+Components / Features
+
+4 sections: Company, Support, Legal, Social icons
+
+Bottom mini-player showing currently playing track
+
+Tasks
+
+ Create Footer component
+
+ Add links for each section
+
+ Add social icons (Twitter, LinkedIn, Instagram, Facebook)
+
+ Add mini-player bar (static placeholder for now)
+
+ Responsive footer layout
+
+8️. Styles / Theme
+
+Primary color: #00CFFF (buttons, highlights)
+
+Background: #FFFFFF
+
+Cards: rounded corners, subtle shadows
+
+Fonts: sans-serif, clean, modern
+
+Hover animations: buttons and cards
+
+Optional Enhancements
+
+Horizontal scroll for Featured Playlists (mobile-friendly)
+
+Clickable genres → routing to respective genre pages
+
+Play button overlays on hover for playlist/album cards
